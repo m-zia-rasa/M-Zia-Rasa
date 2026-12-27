@@ -1,42 +1,7 @@
 {
   "username": "m-zia-rasa",
-  "generated_at": "2026-12-26T08:37:52.358769+00:00",
+  "generated_at": "2026-12-27T08:47:52.703250+00:00",
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1854,14 +1819,19 @@
     },
     {
       "date": "2026-12-26",
-      "count": 1,
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
+      "count": 2,
       "level": 1
     }
   ],
   "stats": {
-    "total": 1600,
-    "active_days": 93,
-    "current_streak": 10,
+    "total": 1606,
+    "active_days": 94,
+    "current_streak": 11,
     "longest_streak": 12,
     "best_day": {
       "date": "2026-08-31",
